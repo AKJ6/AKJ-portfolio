@@ -54,7 +54,7 @@
   const PROJECTS = [
     { slug: 'cv-basketball-scoring', title: 'CV Basketball Scoring System', repo: 'https://github.com/AKJ6/CV-Basket-Ball-Scoring-System',
       desc: 'FastAPI + YOLO + DeepSORT: shot detection, team tracking, global player re-ID' },
-    { slug: 'voice-ai', title: 'Voice AI: Speech-to-Text & Sound Events', repo: null,
+    { slug: 'voice-ai', title: 'Voice AI: Speech-to-Text & Sound Events', repo: 'https://github.com/AKJ6/voice-ai',
       desc: 'FastAPI + faster-whisper/Deepgram/Cartesia, whistle detection, live WebSocket events' },
     { slug: 'ai-chess-simulator', title: 'AI vs AI Chess Simulator', repo: 'https://github.com/AKJ6/AI-Chess-Simulator',
       desc: 'two local GGUF LLMs play chess; every move validated by python-chess' },
