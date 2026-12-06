@@ -1,6 +1,6 @@
 # AKJ Portfolio
 
-Personal portfolio of Akhilesh — Backend & AI/ML Engineer.
+Personal portfolio of Akhilesh Kumar Jha — Backend & AI/ML Engineer.
 
 A static site (plain HTML + CSS, no build step). Open `index.html` in a browser, or serve it with GitHub Pages.
 
