@@ -8,211 +8,184 @@
 <link rel="icon" href="assets/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a href="#top" class="logo mono">akj<span class="accent">.dev</span></a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+    <a href="#top" class="logo"><span class="green mono">root@</span> AkhileshKumarJha<span class="green">.</span></a>
+    <nav class="mono">
+      <a href="#about">01_ABOUT</a>
+      <a href="#stack">02_STACK</a>
+      <a href="#projects">03_PROJECTS</a>
+      <a href="#contact" class="nav-btn">./contact.sh</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- Hero -->
+  <!-- ================= HERO ================= -->
   <section class="hero wrap">
-    <div class="hero-text">
-      <p class="mono eyebrow">&gt; hello, world</p>
-      <h1>Hi, I'm <span class="accent">Akhilesh Kumar Jha</span>.</h1>
-      <h2>Backend &amp; AI/ML Engineer</h2>
-      <p class="lead">
-        I build reliable backend services and put machine-learning models into production —
-        from REST APIs and real-time computer-vision pipelines to locally hosted LLM systems.
-      </p>
-      <div class="meta">
-        <span>📍 Bangalore, India</span>
-        <span>💼 Cellstrat</span>
+    <div class="hero-left">
+      <span class="status mono"><i></i> SYSTEM.STATUS: ONLINE</span>
+      <h1>Akhilesh<br>Kumar Jha</h1>
+      <p class="role mono"><span id="typed">Backend &amp; AI/ML Engineer</span><span class="caret">_</span></p>
+      <div class="chips mono">
+        <span class="chip c-green">[ BACKEND ]</span>
+        <span class="chip c-blue">[ AI/ML ]</span>
+        <span class="chip c-purple">[ COMPUTER_VISION ]</span>
       </div>
-      <div class="cta">
-        <a class="btn primary" href="#projects">View projects</a>
-        <a class="btn" href="https://www.linkedin.com/in/akhilesh-kumar-j-5a6515274/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-          LinkedIn
-        </a>
+      <p class="quote mono">&gt; Building reliable APIs and shipping ML models into production — from CV pipelines to local LLM systems.</p>
+      <div class="cta mono">
+        <a class="btn btn-green" href="https://www.linkedin.com/in/akhilesh-kumar-j-5a6515274/" target="_blank" rel="noopener">init_contact()</a>
+        <a class="btn" href="#projects">cd ./projects</a>
       </div>
     </div>
-    <div class="hero-photo">
-      <img src="assets/profile.jpg" alt="Portrait of Akhilesh Kumar Jha" width="320" height="320">
+
+    <div class="terminal" id="term" aria-label="Interactive terminal">
+      <div class="term-bar">
+        <span class="dots"><i class="r"></i><i class="y"></i><i class="g"></i></span>
+        <span class="term-title mono">akhilesh@dev: ~</span>
+        <span class="bars"><i></i><i></i><i></i></span>
+      </div>
+      <div class="term-body mono" id="termBody">
+        <div id="termOut"></div>
+        <form id="termForm" class="term-line" autocomplete="off">
+          <label for="termIn" class="prompt">akhilesh@dev:~$</label>
+          <input id="termIn" type="text" spellcheck="false" aria-label="Type a command, e.g. help">
+        </form>
+      </div>
     </div>
   </section>
 
-  <!-- About -->
+  <!-- ================= ABOUT ================= -->
   <section id="about" class="wrap section">
-    <h3 class="section-title"><span class="mono accent">01.</span> About</h3>
-    <div class="about-grid">
-      <p>
-        I'm a software engineer focused on the backend and on applied AI. I enjoy the part of
-        ML that happens after the notebook: wrapping models in clean APIs, building data
-        pipelines, validating model output before it touches real state, and making the whole
-        thing run fast on modest hardware.
-      </p>
-      <p>
-        My work spans <strong>computer vision</strong> (object detection and multi-object tracking
-        with YOLO and DeepSORT), <strong>LLM applications</strong> (local quantized inference with
-        llama.cpp), <strong>classical ML</strong> (feature engineering and ensemble models), and
-        <strong>systems programming</strong> (sockets, threading, TLS).
-      </p>
-    </div>
-  </section>
-
-  <!-- Skills -->
-  <section id="skills" class="wrap section">
-    <h3 class="section-title"><span class="mono accent">02.</span> Skills</h3>
-    <div class="skills">
-      <div class="card">
-        <h4>Backend</h4>
-        <ul class="tags">
-          <li>Python</li><li>FastAPI</li><li>REST APIs</li><li>Sockets &amp; Threading</li>
-          <li>SSL/TLS</li><li>JSON persistence</li><li>C</li>
-        </ul>
+    <h2 class="cmd mono"><span class="green">$</span> neofetch <span class="dim">--user akhilesh</span></h2>
+    <div class="neofetch panel">
+      <img src="assets/profile.jpg" alt="Portrait of Akhilesh Kumar Jha" width="240" height="240">
+      <div class="nf-info mono">
+        <p class="nf-head"><span class="green">akhilesh</span>@<span class="green">dev</span></p>
+        <p class="dim">-----------------</p>
+        <p><b>Name</b>: Akhilesh Kumar Jha</p>
+        <p><b>Role</b>: Backend &amp; AI/ML Engineer</p>
+        <p><b>Company</b>: Cellstrat</p>
+        <p><b>Location</b>: Bangalore, India</p>
+        <p><b>Languages</b>: Python, C, GDScript</p>
+        <p><b>Focus</b>: APIs · Computer Vision · LLMs · ML pipelines</p>
+        <p><b>Shell</b>: bash &nbsp;<b>OS</b>: Linux</p>
+        <p class="palette"><i></i><i></i><i></i><i></i><i></i><i></i></p>
       </div>
-      <div class="card">
-        <h4>AI / ML</h4>
-        <ul class="tags">
-          <li>scikit-learn</li><li>Random Forest</li><li>Feature engineering</li>
-          <li>Model evaluation</li><li>pandas</li><li>NumPy</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h4>Computer Vision &amp; LLMs</h4>
-        <ul class="tags">
-          <li>YOLO</li><li>OpenCV</li><li>DeepSORT</li><li>Object tracking</li>
-          <li>llama-cpp-python</li><li>GGUF / quantization</li><li>Hugging Face Hub</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h4>Tools</h4>
-        <ul class="tags">
-          <li>Git &amp; GitHub</li><li>Linux</li><li>PySide6</li><li>Open-Meteo API</li><li>Godot</li>
-        </ul>
+      <div class="nf-text">
+        <p class="dim mono">// cat about.md</p>
+        <p>
+          I'm a software engineer focused on the backend and on applied AI. I like the part of ML
+          that happens after the notebook: wrapping models in clean APIs, building data pipelines,
+          validating model output before it touches real state, and making it all run well on
+          modest hardware.
+        </p>
+        <p>
+          My work spans <b>computer vision</b> (YOLO detection and DeepSORT tracking),
+          <b>LLM applications</b> (local quantized inference with llama.cpp),
+          <b>classical ML</b> (feature engineering and ensemble models) and
+          <b>systems programming</b> (sockets, threading, TLS).
+        </p>
       </div>
     </div>
   </section>
 
-  <!-- Projects -->
+  <!-- ================= STACK ================= -->
+  <section id="stack" class="wrap section">
+    <h2 class="cmd mono"><span class="green">$</span> ls ./stack</h2>
+    <div class="stack-grid">
+      <div class="panel">
+        <p class="dir mono">backend/</p>
+        <ul class="mono"><li>Python</li><li>FastAPI</li><li>REST APIs</li><li>Sockets &amp; Threading</li><li>SSL/TLS</li><li>C</li></ul>
+      </div>
+      <div class="panel">
+        <p class="dir mono">ai_ml/</p>
+        <ul class="mono"><li>scikit-learn</li><li>Random Forest</li><li>Feature engineering</li><li>Model evaluation</li><li>pandas</li><li>NumPy</li></ul>
+      </div>
+      <div class="panel">
+        <p class="dir mono">vision_llm/</p>
+        <ul class="mono"><li>YOLO</li><li>OpenCV</li><li>DeepSORT</li><li>llama-cpp-python</li><li>GGUF quantization</li><li>Hugging Face Hub</li></ul>
+      </div>
+      <div class="panel">
+        <p class="dir mono">tools/</p>
+        <ul class="mono"><li>Git &amp; GitHub</li><li>Linux</li><li>PySide6</li><li>Open-Meteo API</li><li>Godot</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
   <section id="projects" class="wrap section">
-    <h3 class="section-title"><span class="mono accent">03.</span> Featured Projects</h3>
+    <h2 class="cmd mono"><span class="green">$</span> ls -la ./projects</h2>
     <div class="projects">
 
-      <article class="project featured">
-        <div class="project-head">
-          <span class="pill">Computer Vision · Backend</span>
-          <a href="https://github.com/AKJ6/CV-Basket-Ball-Scoring-System" target="_blank" rel="noopener" aria-label="Open repository">↗</a>
-        </div>
-        <h4>CV Basketball Scoring System</h4>
-        <p>
-          A FastAPI service that analyses uploaded game footage. Four endpoints cover ball and hoop
-          detection, player tracking with team assignment, shot/score detection, and global player
-          re-identification across the video using DeepSORT and appearance embeddings.
-        </p>
-        <ul class="stack mono"><li>FastAPI</li><li>YOLO</li><li>OpenCV</li><li>DeepSORT</li></ul>
-      </article>
+      <a class="project panel" href="https://github.com/AKJ6/CV-Basket-Ball-Scoring-System" target="_blank" rel="noopener">
+        <p class="p-path mono"><span class="dim">drwxr-xr-x</span> ~/projects/<span class="green">cv-basketball-scoring</span></p>
+        <h3>CV Basketball Scoring System</h3>
+        <p>FastAPI service that analyses uploaded game footage: ball and hoop detection, player tracking with team assignment, shot/score detection, and global player re-identification with DeepSORT.</p>
+        <p class="p-tags mono">#fastapi #yolo #opencv #deepsort</p>
+      </a>
 
-      <article class="project featured">
-        <div class="project-head">
-          <span class="pill">LLMs · Systems design</span>
-          <a href="https://github.com/AKJ6/AI-Chess-Simulator" target="_blank" rel="noopener" aria-label="Open repository">↗</a>
-        </div>
-        <h4>AI vs AI Chess Simulator</h4>
-        <p>
-          Two local LLMs play chess against each other, fully offline on CPU. Models only
-          <em>suggest</em> moves; each one is parsed and validated by a rules engine, illegal moves
-          trigger a re-prompt, and state is persisted to JSON after every turn. Logic, AI,
-          persistence and UI are cleanly decoupled.
-        </p>
-        <ul class="stack mono"><li>llama-cpp-python</li><li>GGUF</li><li>python-chess</li><li>PySide6</li></ul>
-      </article>
+      <a class="project panel" href="https://github.com/AKJ6/AI-Chess-Simulator" target="_blank" rel="noopener">
+        <p class="p-path mono"><span class="dim">drwxr-xr-x</span> ~/projects/<span class="green">ai-chess-simulator</span></p>
+        <h3>AI vs AI Chess Simulator</h3>
+        <p>Two local LLMs play chess offline on CPU. Models only suggest moves; each is validated by a rules engine, illegal moves trigger a re-prompt, and state is persisted to JSON every turn.</p>
+        <p class="p-tags mono">#llama.cpp #gguf #python-chess #pyside6</p>
+      </a>
 
-      <article class="project featured">
-        <div class="project-head">
-          <span class="pill">Machine Learning</span>
-          <a href="https://github.com/AKJ6/rainfall-prediction-ml" target="_blank" rel="noopener" aria-label="Open repository">↗</a>
-        </div>
-        <h4>Rainfall Prediction (India)</h4>
-        <p>
-          End-to-end ML pipeline predicting daily rainfall from 17 weather and location features.
-          Builds its own dataset from the Open-Meteo API, trains a pruned Random Forest, and serves
-          live predictions for any location. Test R² 0.63 with a small train/test gap.
-        </p>
-        <ul class="stack mono"><li>scikit-learn</li><li>pandas</li><li>Open-Meteo API</li></ul>
-      </article>
+      <a class="project panel" href="https://github.com/AKJ6/rainfall-prediction-ml" target="_blank" rel="noopener">
+        <p class="p-path mono"><span class="dim">drwxr-xr-x</span> ~/projects/<span class="green">rainfall-prediction-ml</span></p>
+        <h3>Rainfall Prediction (India)</h3>
+        <p>End-to-end ML pipeline predicting daily rainfall from 17 weather features. Builds its own dataset from the Open-Meteo API and trains a pruned Random Forest (test R² 0.63, low overfitting).</p>
+        <p class="p-tags mono">#scikit-learn #pandas #open-meteo</p>
+      </a>
 
-      <article class="project">
-        <div class="project-head">
-          <span class="pill">Networking</span>
-          <a href="https://github.com/AKJ6/Python_Chat_Room" target="_blank" rel="noopener" aria-label="Open repository">↗</a>
-        </div>
-        <h4>Secure Python Chat Room</h4>
-        <p>
-          A multi-client chat server built on raw sockets, with threading and message queues for
-          concurrency and SSL certificates for encrypted transport.
-        </p>
-        <ul class="stack mono"><li>Python</li><li>socket</li><li>threading</li><li>SSL</li></ul>
-      </article>
+      <a class="project panel" href="https://github.com/AKJ6/Python_Chat_Room" target="_blank" rel="noopener">
+        <p class="p-path mono"><span class="dim">drwxr-xr-x</span> ~/projects/<span class="green">python-chat-room</span></p>
+        <h3>Secure Python Chat Room</h3>
+        <p>Multi-client chat server on raw sockets, using threads and message queues for concurrency and SSL certificates for encrypted transport.</p>
+        <p class="p-tags mono">#python #socket #threading #ssl</p>
+      </a>
 
-      <article class="project">
-        <div class="project-head">
-          <span class="pill">Data Structures</span>
-          <a href="https://github.com/AKJ6/University_management_using_stack" target="_blank" rel="noopener" aria-label="Open repository">↗</a>
-        </div>
-        <h4>University Management System</h4>
-        <p>
-          A record-management system written in C, built around a hand-implemented stack to
-          manage student data.
-        </p>
-        <ul class="stack mono"><li>C</li><li>Data structures</li></ul>
-      </article>
+      <a class="project panel" href="https://github.com/AKJ6/University_management_using_stack" target="_blank" rel="noopener">
+        <p class="p-path mono"><span class="dim">drwxr-xr-x</span> ~/projects/<span class="green">university-management</span></p>
+        <h3>University Management System</h3>
+        <p>Record-management system written in C around a hand-implemented stack for student data.</p>
+        <p class="p-tags mono">#c #data-structures</p>
+      </a>
 
-      <article class="project">
-        <div class="project-head">
-          <span class="pill">Game Dev</span>
-          <a href="https://github.com/AKJ6/Godot_game_gun_mechanics" target="_blank" rel="noopener" aria-label="Open repository">↗</a>
-        </div>
-        <h4>Godot Gun Mechanics</h4>
-        <p>
-          Player movement, weapon pickup and projectile systems implemented as reusable
-          scenes and scripts in the Godot engine.
-        </p>
-        <ul class="stack mono"><li>Godot</li><li>GDScript</li></ul>
-      </article>
+      <a class="project panel" href="https://github.com/AKJ6/Godot_game_gun_mechanics" target="_blank" rel="noopener">
+        <p class="p-path mono"><span class="dim">drwxr-xr-x</span> ~/projects/<span class="green">godot-gun-mechanics</span></p>
+        <h3>Godot Gun Mechanics</h3>
+        <p>Player movement, weapon pickup and projectile systems built as reusable scenes and scripts in Godot.</p>
+        <p class="p-tags mono">#godot #gdscript</p>
+      </a>
 
     </div>
   </section>
 
-  <!-- Contact -->
-  <section id="contact" class="wrap section contact">
-    <h3 class="section-title"><span class="mono accent">04.</span> Get in touch</h3>
-    <p>
-      I'm open to conversations about backend engineering, ML systems and applied AI.
-      The best way to reach me is on LinkedIn.
-    </p>
-    <a class="btn primary" href="https://www.linkedin.com/in/akhilesh-kumar-j-5a6515274/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> Connect on LinkedIn</a>
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="wrap section">
+    <h2 class="cmd mono"><span class="green">$</span> ./contact.sh</h2>
+    <div class="panel contact mono">
+      <p><span class="green">&gt;</span> establishing connection...</p>
+      <p><span class="green">&gt;</span> open to conversations about backend engineering, ML systems and applied AI.</p>
+      <p><span class="green">&gt;</span> preferred channel: <b>LinkedIn</b></p>
+      <a class="btn btn-green" href="https://www.linkedin.com/in/akhilesh-kumar-j-5a6515274/" target="_blank" rel="noopener">connect --linkedin</a>
+    </div>
   </section>
 
 </main>
 
 <footer class="wrap footer mono">
-  © <span id="year">2026</span> Akhilesh Kumar Jha · Built with plain HTML &amp; CSS
+  <span class="green">$</span> echo "© <span id="year">2026</span> Akhilesh Kumar Jha" <span class="dim">// built with plain HTML, CSS &amp; JS</span>
 </footer>
 
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="terminal.js"></script>
 </body>
 </html>
